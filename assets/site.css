@@ -185,7 +185,7 @@ a.cd:hover{transform:translateY(-3px);border-color:rgba(29,78,158,.4);box-shadow
 .fl b{display:block;font:500 11px var(--en);letter-spacing:.16em;color:var(--deep);text-transform:uppercase}
 .fl div+div{padding-left:14px;border-left:1px solid var(--line)}
 .doors{position:relative;z-index:2;margin-top:clamp(20px,2.4vw,32px)}
-.doors ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.doors ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .door{display:grid;grid-template-columns:48px 1fr 22px;gap:0 16px;align-items:center;padding:20px 22px;height:100%;transition:transform .3s,background .3s}
 .door:hover{transform:translateY(-4px);background:var(--glass2)}
 .door .ci,.svc .ci{border-radius:50%;background:linear-gradient(135deg,#DCEEFC,#EDE9FD);display:grid;place-items:center;color:var(--deep)}

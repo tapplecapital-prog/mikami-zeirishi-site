@@ -1,0 +1,3 @@
+/* 仕上げだけ税理士のお申込みフォーム（form.css に足す分だけ） */
+.cf .k-out{padding:16px 18px;border-left:4px solid #B97700;border-radius:0 12px 12px 0;background:#FFF7E3;color:#4A3600;font-size:14.5px;line-height:1.8}
+.cf .chip input[type=checkbox]+span::before{border-radius:5px}
